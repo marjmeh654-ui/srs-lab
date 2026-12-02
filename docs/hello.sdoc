@@ -1,0 +1,11 @@
+[DOCUMENT]
+TITLE: My First SRS Document
+
+[TEXT]
+STATEMENT: >>>
+hi this is my first file
+<<<
+
+[REQUIREMENT]
+TITLE: User Login
+STATEMENT: The system shall allow users to log in using a valid username and password.
